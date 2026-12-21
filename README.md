@@ -100,3 +100,25 @@ Pull requests are welcome!  Feel free to open an issue or submit a PR with impro
 ---
 
 This project is provided as‑is with no warranty.  Please test thoroughly and adapt it to your own environment and compliance requirements.
+
+<!-- bm1-verweise:start -->
+
+## More from BM1
+
+| Project | Purpose |
+| ------- | ------- |
+| [Timesheets for Odoo](https://github.com/BM1-de/timesheets-for-odoo) | Log working time and attendance from the macOS menu bar |
+| [helloHQ MCP](https://github.com/BM1-de/hellohq-mcp) | Work with helloHQ projects, contacts and time entries through an AI assistant |
+| [Zammad MCP](https://github.com/BM1-de/zammad-mcp) | Prepare shared drafts and replies in Zammad through an AI assistant |
+
+## About BM1
+
+<a href="https://bm1.de"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/bm1/logo-bm1-negativ.svg"><img src="docs/bm1/logo-bm1.svg" alt="BM1" width="180"></picture></a>
+
+Built and maintained by [BM1](https://bm1.de), Baumgärtner Marketing GmbH from
+Bayreuth, Germany: an agency for [websites](https://bm1.de/websites/),
+[web development](https://bm1.de/webentwicklung/), [SEO](https://bm1.de/seo/)
+and [custom digital solutions](https://bm1.de/digitale-spezial-themen/). If you need
+help with Microsoft Graph, your website or a custom integration, [talk to us](https://bm1.de/kontakt/).
+
+<!-- bm1-verweise:end -->
